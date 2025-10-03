@@ -1,1 +1,0 @@
-associates it with the given value and returns null, else returns the current value.
