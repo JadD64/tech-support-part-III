@@ -1,3 +1,4 @@
+/** ... */
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.ArrayList;
@@ -37,7 +38,17 @@ public class Responder
         fillDefaultResponses();
         randomGenerator = new Random();
     }
-
+    
+        /**
+     * Returns the map of known keywords and their associated responses.
+     *
+     * @return the {@code HashMap} containing keywords and their corresponding response strings
+     */
+    public HashMap<String, String> getResponseMap()
+    {
+        return responseMap;
+    }
+    
     /**
      * Generate a response from a given set of input words.
      * 
